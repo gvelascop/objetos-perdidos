@@ -65,15 +65,6 @@ Esta documentación incluye:
 - Ejemplos de uso
 - Posibilidad de probar los endpoints directamente desde la interfaz
 
-## 🐛 Problemas Corregidos
-
-✅ **Frontend package.json actualizado** con dependencias faltantes (react, react-dom, vite)
-✅ **Corrección de import** en app.jsx (Object.jsx en lugar de Objects.jsx)
-✅ **Creado index.html** para Vite
-✅ **Creado vite.config.js** con configuración de React
-✅ **Backend package.json completado** con todas las dependencias (express, cors, better-sqlite3)
-✅ **Creado .gitignore** para ambos entornos
-
 ## 📝 API Endpoints
 
 - `GET /` - Estado de la API
@@ -96,6 +87,23 @@ SQLite con tabla `objects` que contiene:
 - status
 - claimantName
 - deliveryDate
+
+### ⚠️ TODO: Migración a MongoDB
+
+Actualmente el proyecto usa SQLite. Está pendiente:
+- [ ] Agregar soporte para MongoDB
+- [ ] Crear conexión a base de datos MongoDB
+- [ ] Reemplazar SQLite con MongoDB
+- [ ] Actualizar modelos y controladores para Mongoose
+- [ ] Migraciones de datos de SQLite a MongoDB
+- [ ] Documentación de variables de entorno (.env)
+
+**Cambios necesarios:**
+- Instalar: `mongoose`, `dotenv`
+- Crear archivo `.env` con `MONGODB_URI`
+- Crear modelos Mongoose
+- Actualizar controladores para usar async/await con Mongoose
+- Agregar validación con schemas de Mongoose
 
 ## 💡 Notas
 
